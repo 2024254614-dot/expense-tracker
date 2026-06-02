@@ -1,0 +1,44 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 16px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important;
+}
+
+.table th {
+    font-weight: 600;
+    border-top: none;
+}
+
+.btn-sm {
+    border-radius: 8px;
+}
+
+#totalAmount {
+    color: #2c3e66;
+    font-size: 2.2rem;
+}
+
+select.form-select, input.form-control {
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0a58ca);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 24px;
+}
+
+.btn-danger, .btn-warning {
+    border-radius: 8px;
+}
